@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<aside class="sidebar" id="sidebar">
+    <div class="brand">
+        <i class="fas fa-graduation-cap"></i>
+        <span>WCTM</span>
+    </div>
+
+    <p class="menu-title">MAIN MENU</p>
+
+    <nav>
+        <a href="#dashboard" class="nav-link active"><i class="fas fa-chart-pie"></i> Dashboard</a>
+        <a href="#departments" class="nav-link"><i class="fas fa-building"></i> Departments</a>
+        <a href="#courses" class="nav-link"><i class="fas fa-book-open"></i> Courses</a>
+        <a href="#students" class="nav-link"><i class="fas fa-users"></i> Students</a>
+        <a href="#faculty" class="nav-link"><i class="fas fa-chalkboard-teacher"></i> Faculty</a>
+        <a href="#events" class="nav-link"><i class="fas fa-calendar-alt"></i> Events</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <div class="admin-avatar">PK</div>
+        <div>
+            <strong>PRAVAT</strong>
+            <small>College Student</small>
+        </div>
+        <i class="fas fa-ellipsis-v"></i>
+    </div>
+</aside>
+
+<main class="main-content">
+
+    <header class="topbar">
+        <div class="header-left">
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div>
+                <h2>Dashboard Overview</h2>
+                <p>Welcome back! Here's your college overview.</p>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" title="Change theme">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+            <button class="notification">
+                <i class="far fa-bell"></i>
+                <span></span>
+            </button>
+            <div class="profile">PK</div>
+        </div>
+    </header>
+
+    <!-- Hero Background -->
+    <section class="hero" id="dashboard">
+        <div class="hero-content">
+            <span class="hero-tag">WELCOME TO WCTM</span>
+            <h1>Build Your Future<br>With Quality Education.</h1>
+            <p>Manage your college, connect with students and faculty, and explore academic excellence in one place.</p>
+
+            <div class="hero-buttons">
+                <a href="#departments" class="primary-btn">Explore Departments <i class="fas fa-arrow-right"></i></a>
+                <a href="#events" class="secondary-btn">Upcoming Events</a>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span><i class="fas fa-map-marker-alt"></i> Delhi</span>
+            <span><i class="fas fa-star"></i> Your dream our responsibility</span>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+        <div class="stat-card">
+            <div class="stat-icon green"><i class="fas fa-user-graduate"></i></div>
+            <p>Total Students</p>
+            <h2>1000+</h2>
+            <small><i class="fas fa-arrow-up"></i> Active student records</small>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon blue"><i class="fas fa-chalkboard-teacher"></i></div>
+            <p>Total Faculty</p>
+            <h2>65+</h2>
+            <small>Teaching professionals</small>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon orange"><i class="fas fa-book"></i></div>
+            <p>Total Courses</p>
+            <h2>10+</h2>
+            <small>Academic programs</small>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon purple"><i class="fas fa-building"></i></div>
+            <p>Departments</p>
+            <h2>7+</h2>
+            <small>Academic departments</small>
+        </div>
+    </section>
+
+    <!-- Departments -->
+    <section class="section" id="departments">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">ACADEMIC EXCELLENCE</span>
+                <h2>Our Departments</h2>
+                <p>Discover our academic departments and learning opportunities.</p>
+            </div>
+            <a href="#courses" class="view-link">View Courses <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="card-grid">
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3>Computer Science</h3>
+                <p>Explore programming, AI, software development and modern technologies.</p>
+                <div class="card-footer"><span>450 Students</span><i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-calculator"></i></div>
+                <h3>Mathematics</h3>
+                <p>Develop analytical thinking and advanced mathematical knowledge.</p>
+                <div class="card-footer"><span>280 Students</span><i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-flask"></i></div>
+                <h3>Science</h3>
+                <p>Discover physics, chemistry, practical learning and research.</p>
+                <div class="card-footer"><span>320 Students</span><i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>Management</h3>
+                <p>Learn leadership, business administration and management skills.</p>
+                <div class="card-footer"><span>350 Students</span><i class="fas fa-arrow-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="section" id="courses">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">LEARNING PROGRAMS</span>
+                <h2>Popular Courses</h2>
+                <p>Explore our popular academic programs.</p>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                        <th>Seats</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>MCA</td><td>2 Years</td><td>120</td><td><span class="status">Active</span></td></tr>
+                    <tr><td>BCA</td><td>3 Years</td><td>180</td><td><span class="status">Active</span></td></tr>
+                    <tr><td>MBA</td><td>2 Years</td><td>100</td><td><span class="status">Active</span></td></tr>
+                    <tr><td>B.Sc</td><td>3 Years</td><td>150</td><td><span class="status">Active</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Students -->
+    <section class="section" id="students">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">STUDENT COMMUNITY</span>
+                <h2>Recent Students</h2>
+                <p>Recently registered students in our college.</p>
+            </div>
+            <input type="search" id="studentSearch" placeholder="Search students...">
+        </div>
+
+        <div class="table-container">
+            <table id="studentTable">
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Roll Number</th>
+                        <th>Course</th>
+                        <th>Year</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Rahul Sharma</td><td>ST101</td><td>MCA</td><td>1st Year</td><td><span class="status">Active</span></td></tr>
+                    <tr><td>Priya Singh</td><td>ST102</td><td>BCA</td><td>2nd Year</td><td><span class="status">Active</span></td></tr>
+                    <tr><td>Amit Kumar</td><td>ST103</td><td>MBA</td><td>1st Year</td><td><span class="status">Active</span></td></tr>
+                    <tr><td>Neha Verma</td><td>ST104</td><td>B.Sc</td><td>3rd Year</td><td><span class="status">Active</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Faculty -->
+    <section class="section" id="faculty">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">OUR EDUCATORS</span>
+                <h2>Meet Our Faculty</h2>
+                <p>Learn from our experienced teaching professionals.</p>
+            </div>
+        </div>
+
+        <div class="card-grid faculty-grid">
+            <div class="faculty-card">
+                <div class="faculty-avatar">RS</div>
+                <h3>Dr. Rajesh Sharma</h3>
+                <p>Computer Science</p>
+                <span>Professor</span>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-avatar">PK</div>
+                <h3>Dr. Priya Kumar</h3>
+                <p>Mathematics</p>
+                <span>Associate Professor</span>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-avatar">AM</div>
+                <h3>Mr. Amit Mehta</h3>
+                <p>Management</p>
+                <span>Assistant Professor</span>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-avatar">NV</div>
+                <h3>Dr. Neha Verma</h3>
+                <p>Science</p>
+                <span>Professor</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section class="section" id="events">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">CAMPUS LIFE</span>
+                <h2>Upcoming Events</h2>
+                <p>Stay connected with the latest college activities.</p>
+            </div>
+        </div>
+
+        <div class="event-list">
+            <div class="event">
+                <div class="event-date"><strong>20</strong><small>DEC</small></div>
+                <div class="event-info"><h3>Annual College Fest</h3><p><i class="far fa-clock"></i> 10:00 AM · College Auditorium</p></div>
+                <span class="event-label">Cultural</span>
+            </div>
+
+            <div class="event">
+                <div class="event-date"><strong>25</strong><small>DEC</small></div>
+                <div class="event-info"><h3>Technical Workshop</h3><p><i class="far fa-clock"></i> 11:00 AM · Computer Lab</p></div>
+                <span class="event-label">Technology</span>
+            </div>
+
+            <div class="event">
+                <div class="event-date"><strong>05</strong><small>JAN</small></div>
+                <div class="event-info"><h3>Sports Competition</h3><p><i class="far fa-clock"></i> 09:00 AM · College Ground</p></div>
+                <span class="event-label">Sports</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-brand"><i class="fas fa-graduation-cap"></i> EduManage</div>
+        <p>© 2026 EduManage College Management. All Rights Reserved.</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
