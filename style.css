@@ -223,7 +223,7 @@ body {
     color: white;
     background:
         linear-gradient(90deg, rgba(6, 35, 23, .93), rgba(6, 35, 23, .62), rgba(6, 35, 23, .18)),
-        url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1800&q=85')
+        url('k.avif')
         center 48% / cover no-repeat;
     box-shadow: var(--shadow);
     margin-bottom: 30px;
